@@ -1,4 +1,4 @@
-# 🧠 DemMA: Dementia Multi-Turn Dialogue Agent with Expert-Guided Reasoning and Action Simulation
+# 👵👴🏻 DemMA: Dementia Multi-Turn Dialogue Agent with Expert-Guided Reasoning and Action Simulation
 
 ---
 
@@ -39,9 +39,8 @@ Experiments and human evaluations demonstrate that DemMA produces more **clinica
 
 ## 🖼️ Framework Overview
 <p align="center">
-  <img src="assets/demma_model" width="85%">
+  <img src="assets/demma_model.png" width="85%">
 </p>
-
 <p align="center">
   <em>DemMA integrates three components: 1. Clinically grounded patient persona formation module; 2.
 Multi-agent dialogue dataset generation pipeline encompassing memory analysis, planning, language generation,
