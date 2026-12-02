@@ -13,13 +13,11 @@ from datetime import datetime
 from pathlib import Path
 from typing import Dict, List, Any, Optional, Tuple
 
-import bitsandbytes as bnb
 import torch
 import torch.nn as nn
 from torch.utils.data import Dataset, DataLoader
 from transformers import AutoTokenizer, AutoModelForCausalLM, get_cosine_schedule_with_warmup, set_seed
 from tqdm import tqdm
-from sklearn.metrics import f1_score, precision_score, recall_score
 
 
 # =========================
@@ -128,17 +126,13 @@ def parse_args() -> Config:
     p.add_argument("--logging_steps", type=int, default=Config.logging_steps)
     p.add_argument("--early_stopping_patience", type=int, default=Config.early_stopping_patience)
 
-    p.add_argument("--no_fp16", action="store_true", help="Disable fp16.")
-    p.add_argument("--no_gradient_checkpointing", action="store_true", help="Disable gradient checkpointing.")
+    p.add_argument("--no_fp16", dest="fp16", action="store_false", default=Config.fp16, help="Disable fp16.")
+    p.add_argument("--no_gradient_checkpointing", dest="gradient_checkpointing", action="store_false", default=Config.gradient_checkpointing, help="Disable gradient checkpointing.")
     p.add_argument("--num_workers", type=int, default=Config.num_workers)
     p.add_argument("--save_every_epoch", action="store_true")
     p.add_argument("--quiet_logs", action="store_true")
 
-    a = p.parse_args()
-    cfg = Config(**vars(a))
-    cfg.fp16 = not a.no_fp16
-    cfg.gradient_checkpointing = not a.no_gradient_checkpointing
-    return cfg
+    return Config(**vars(p.parse_args()))
 
 
 # =========================
@@ -463,6 +457,8 @@ class Metrics:
             "loss_action": self.action / n,
         }
         if self.action_preds:
+            from sklearn.metrics import f1_score, precision_score, recall_score
+
             preds = torch.cat(self.action_preds, dim=0).numpy()
             targets = torch.cat(self.action_targets, dim=0).numpy()
             preds_bin = (preds > 0.5).astype(int)
@@ -540,6 +536,8 @@ def evaluate(model, loader, loss_fn, device, cfg: Config):
 # =========================
 def main():
     cfg = parse_args()
+    import bitsandbytes as bnb
+
     set_seed(cfg.seed)
 
     output_dir = Path(cfg.output_dir)

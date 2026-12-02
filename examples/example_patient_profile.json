@@ -1,0 +1,15 @@
+{
+  "persona": "AD-early",
+  "icf_b126_profile": {
+    "extraversion": -1,
+    "agreeableness": -1,
+    "conscientiousness": -2,
+    "emotional_stability": -2
+  },
+  "memory_profile": {
+    "deficit_type": "encoding_deficit",
+    "has_recent_episodic": false,
+    "has_remote_episodic": true,
+    "benefits_from_cues": false
+  }
+}

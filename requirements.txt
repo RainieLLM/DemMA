@@ -1,0 +1,5 @@
+torch>=2.6
+transformers>=4.57.1,<5
+huggingface_hub>=0.34
+accelerate
+numpy
