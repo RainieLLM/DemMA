@@ -117,3 +117,7 @@ If you find this work useful, please cite:
 ## ⚠️ Disclaimer
 
 This repository is intended for **research purposes only** and is not a clinical tool.
+
+## Hugging Face auxiliary-file archive
+
+The original training and inference scripts, example memory and schedule files, metrics, and chat tests from `hulehule/DemMA-Planner-SFT` are preserved in [`archives/DemMA-Planner-SFT`](archives/DemMA-Planner-SFT/README.md). Model weights and the current quick start remain on [Hugging Face](https://huggingface.co/hulehule/DemMA-Planner-SFT).
