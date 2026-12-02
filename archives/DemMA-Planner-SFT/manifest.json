@@ -1,0 +1,86 @@
+{
+  "source_repository": "https://huggingface.co/hulehule/DemMA-Planner-SFT",
+  "source_revision": "882fe261e9df079c4d9e18d495f9cb54b77ec1f5",
+  "files": [
+    {
+      "path": "dema_sft_train.py",
+      "source_path": "dema_sft_train.py",
+      "bytes": 23315,
+      "sha256": "c0d41eb22c18209d5256e6bdb019c2fdd161d3d16fe09c224a39de223f4fc97f",
+      "git_blob_sha1": "a9aba40b1035ab9cf428f0a8075a88736e571216",
+      "hugging_face_action": "move_to_archive"
+    },
+    {
+      "path": "demma_planner_inference.py",
+      "source_path": "demma_planner_inference.py",
+      "bytes": 14439,
+      "sha256": "76c37fbfb12d4f609f60f21d7cf04e4e8a7a897658ebe12b0d895defa7e406b9",
+      "git_blob_sha1": "46efff91ede914cdd77fdff863e00623eae2a522",
+      "hugging_face_action": "move_to_archive"
+    },
+    {
+      "path": "inference_with_mem.py",
+      "source_path": "inference_with_mem.py",
+      "bytes": 18838,
+      "sha256": "6a9ae940cb37eb194850352590bee6e42bd6b58beac8381d498737e106f1b145",
+      "git_blob_sha1": "0e2e9b2cc8227d543153b43c5fdafbe8b574e6f3",
+      "hugging_face_action": "move_to_archive"
+    },
+    {
+      "path": "memories_27_long.json",
+      "source_path": "memories_27_long.json",
+      "bytes": 180701,
+      "sha256": "89f5990ab942f2ac44a59e544b4405c6c7f59805209318b425790d59923bf197",
+      "git_blob_sha1": "1a191d3c74e56ddd519c33705913f2594bea13ed",
+      "hugging_face_action": "move_to_archive"
+    },
+    {
+      "path": "weekly_schedule.jsonl",
+      "source_path": "weekly_schedule.jsonl",
+      "bytes": 94025,
+      "sha256": "3d1731200dd036b326b786dde1ab89f8885aa46f0564f177d76a6a122c1c473d",
+      "git_blob_sha1": "784305587d25f9ad7e189e3a6da45f78a5da2d06",
+      "hugging_face_action": "move_to_archive"
+    },
+    {
+      "path": "metrics.json",
+      "source_path": "metrics.json",
+      "bytes": 602,
+      "sha256": "34a2eeae8fb4c01fe0f228500848a5a262648d1ec1120134b1366aefe43ddefd",
+      "git_blob_sha1": "5f916e2932b7a696af752476d03aca6ba2a38fce",
+      "hugging_face_action": "move_to_archive"
+    },
+    {
+      "path": "tests/test_chat.py",
+      "source_path": "tests/test_chat.py",
+      "bytes": 8144,
+      "sha256": "5cf11006b3bcd0135ab086dd1757f432a40abb09f87d141e1bbee6ec820fcf15",
+      "git_blob_sha1": "9d3f766ad5aa2da8db8a86c92175905d8cadabc6",
+      "hugging_face_action": "move_to_archive"
+    },
+    {
+      "path": "chat.py",
+      "source_path": "chat.py",
+      "bytes": 11600,
+      "sha256": "0055e81e04e2edef7ca126bd6c08a27123bf6c96a102d52cae32f354d250bfc3",
+      "git_blob_sha1": "82deb990748c95b29f282e54be2fea4b3aaaaba9",
+      "hugging_face_action": "retain_on_hub"
+    },
+    {
+      "path": "requirements.txt",
+      "source_path": "requirements.txt",
+      "bytes": 57,
+      "sha256": "49eb646c75fe9dfdc0573366bfe70c58c95229de1cfdc02dbac82db571f79141",
+      "git_blob_sha1": "693d2a7d8a715f6ef6a484cf087b2da912a6fe6f",
+      "hugging_face_action": "retain_on_hub"
+    },
+    {
+      "path": "MODEL_CARD.md",
+      "source_path": "README.md",
+      "bytes": 4834,
+      "sha256": "22e983341464b423fd4795245a2f33da2096c9a896cfab5169dd6b91844a3593",
+      "git_blob_sha1": "15c678f1ce9094b1494a8925a306158ff4a8823e",
+      "hugging_face_action": "retain_on_hub"
+    }
+  ]
+}
